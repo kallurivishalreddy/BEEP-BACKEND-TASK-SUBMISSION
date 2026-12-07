@@ -1,0 +1,65 @@
+1)PROMPT 1 FOR PATCHING,TESTING AND REVIEW THE CHANGES (1ST ITERATION)
+
+Act as an experienced backend engineer. Complete the BEEP engineering assignment (Backend track) accurately, using the simplest reliable implementation without unnecessary complexity.
+First, read ISSUE.md, README.md, the assignment requirements, AI-Augmented Engineering Workflow, AI Agent Engineering Principles, and Prompt 1 from the AI Engineering Implementation and Review Prompts available in the repository. Read the complete source code and existing tests line by line. Understand the dataset, function contracts, dependencies, execution flow and expected behaviour before changing any code.
+Run the original tests and establish the baseline. Identify the exact root cause of all known failures and investigate potential hidden-test failures, edge cases, incorrect assumptions and integration issues. Create independent tests based on the requirements, not the current implementation. Reproduce and confirm suspected defects before patching.
+Apply minimal but complete root-cause fixes. Fix the underlying logic rather than only the reported examples. Do not modify, weaken or delete original tests, rename existing functions, change unrelated behaviour or hardcode expected results.
+Implement search(jobs, city=None, role_contains=None, fresher_only=True) in jobfeed/feed.py and expose it through GET /jobs?city=Pune&q=analyst. Preserve all applicable existing contracts. Use a simple backend architecture with minimal dependencies.
+Compare the original and patched backend behaviour. Retest all confirmed defects, independently varied cases, boundary conditions, combined filters, deduplication, experience eligibility, sorting, empty results and backward compatibility. Verify correctness and completeness against the actual dataset of 325 records using independent expected results.
+Create and execute a lightweight PowerShell verification script compatible with the local Windows environment. Run pytest, start the actual backend server, send real HTTP requests, independently validate complete JSON responses, measure latency, check repeated requests and safely stop the server. Do not use mocked execution as proof of end-to-end correctness.
+After implementation, review the complete production code, tests and final diff line by line against every applicable requirement. Identify any remaining functional, integration, reliability, security or efficiency issues. Confirm each suspected issue through reproducible evidence, apply accurate root-cause fixes and retest affected paths.
+Run the complete final regression suite and real HTTP end-to-end evaluation on the final candidate. Require 100% pass for applicable deterministic acceptance tests and 100% precision and recall on evaluated search cases, with zero known unresolved functional defects or regressions. Verify that the original tests remain unchanged.
+Prepare a clear README with installation, execution and testing commands, and write NOTES.md within the mandatory 10-line limit explaining what broke, what changed, what was discarded and any genuine limitations.
+Finally, report the baseline versus final results, confirmed root causes, fixes, actual test counts, requirement coverage, end-to-end results, measured performance, changed files and remaining limitations. Distinguish verified, failed, blocked and untested behaviour.
+Complete all feasible implementation, testing, diagnosis, correction and self-verification autonomously in this session. Do not stop after merely identifying issues. Avoid speculative changes, redundant testing, overengineering and unsupported perfection claims. Do not claim that the employer's inaccessible hidden tests have passed. Stop when all applicable acceptance criteria are satisfied or a genuine blocker remains.
+Prepare the final candidate for fresh-context independent review. Do not push, deploy or submit without my approval.
+
+2)2ND PROMPT INDEPENDENT REVIEW AND PATCH REMANING ISSUES(2ND ITERATION)
+
+[07-12-2026 13:51] 2410030255- KALLURI VISHAL REDDY: Act as an experienced senior backend engineer and independent code reviewer. Perform a complete, deep, evidence-based review of the implemented BEEP backend assignment.
+Read the original assignment requirements, ISSUE.md, README.md, NOTES.md, AI-Augmented Engineering Workflow, AI Agent Engineering Principles, and Prompt 2 from the AI Engineering Implementation and Review Prompts in the repository. Read the previous implementation report and treat its claims as unverified until independently confirmed.
+Read the complete production code, tests, verification scripts and configuration line by line without skipping any relevant code. Understand the entire backend architecture, data flow, function contracts, dependencies, HTTP request handling and response generation before making any changes.
+Independently review every applicable requirement against the actual implementation. Investigate possible hidden-test failures, incorrect logic, missing functionality, boundary conditions, regressions, weak test assertions, integration gaps, security issues, unnecessary complexity and inefficient operations.
+Pay particular attention to city normalization, experience parsing, decimal values, fresher and internship eligibility, duplicate identity, filtering order, stable sorting, combined search filters, input mutation, backward compatibility, HTTP query parsing, JSON responses, error handling and server lifecycle.
+Create independent held-out tests with expected results derived from the original requirements and dataset, not the production implementation or previous test oracle. Test and reproduce every suspected material issue before patching. Complete the initial independent assessment and record confirmed defects, exact source locations, root causes and expected versus actual behaviour before changing production code.
+Apply minimal, complete and accurate root-cause fixes for confirmed in-scope defects. Verify the entire affected logic, not just the failing examples. Preserve existing public function names, valid behaviour, original tests and dataset. Do not introduce unnecessary dependencies, architecture changes or speculative fixes.
+Compare the pre-review candidate against the corrected candidate. Retest every confirmed defect, independently varied cases and affected integrations. Verify correctness and completeness against all 325 source records without hardcoding the previously reported result counts.
+Reuse and independently review the existing PowerShell verification script. Execute the complete pytest suite, start the actual backend server, send real HTTP requests and independently validate complete JSON responses, status codes, filtering, ordering, missing records, duplicate records, error paths, repeated requests and measured latency. Confirm safe server shutdown and cleanup. Do not substitute mocked results for real end-to-end execution.
+Review the final production code and complete diff line by line again. Verify that all corrections are accurate, no new regressions or unnecessary complexity were introduced, and every mandatory requirement has sufficient evidence. Run the final integrated regression and HTTP end-to-end verification against the exact final candidate.
+Require 100% pass for applicable deterministic acceptance tests, 100% precision and recall on independently evaluated search cases, unchanged original tests and zero known unresolved in-scope defects. Verify README instructions and the mandatory 10-line limit for NOTES.md. Check that no secrets, virtual environments, temporary files or unnecessary artifacts are included for publication.
+Finally, report:
+Independent findings with severity, root cause and reproduction evidence.
+Confirmed fixes and affected source locations.
+Previous candidate versus final candidate results.
+Actual test counts, requirement satisfaction and HTTP end-to-end results.
+Measured efficiency and remaining limitations.
+Final GO or HOLD verdict for GitHub publication and optional deployment.
+[07-12-2026 13:51] 2410030255- KALLURI VISHAL REDDY: Distinguish independently verified existing code from self-verified new corrections. Do not claim that inaccessible employer hidden tests have passed.
+Complete all feasible review, confirmation, patching and retesting autonomously in this session. Do not manufacture defects, weaken tests, overengineer or repeat completed evaluations without justification. Stop when all applicable acceptance criteria are satisfied or a genuine blocker remains.
+Do not push, deploy or submit without my approval.
+
+3) FINAL STABLE BACKEND VERIFICATION PROMPT (3RD ITERATION)
+
+Act as an experienced senior backend engineer and final independent reviewer. Perform the final comprehensive verification of the BEEP backend without unnecessary changes or overengineering.
+
+1. Read the original assignment, ISSUE.md, README.md, NOTES.md, AI-Augmented Engineering Workflow, AI Agent Engineering Principles, Prompt 2 from the AI Engineering Implementation and Review Prompts, and available previous evaluation evidence. Treat previous PASS claims as hypotheses to verify.
+
+2. Read the complete production codebase, tests, HTTP verification scripts and configuration line by line without skipping any relevant code. Understand all function contracts, execution paths, dataset handling, search logic, HTTP processing, dependencies and error handling before editing.
+
+3. Independently verify the latest corrections for missing/null experience, exact decimal eligibility and malformed HTTP query encoding. Investigate remaining hidden-test risks, incorrect assumptions, boundary conditions, regressions, incomplete requirements, weak test assertions, security issues and unnecessary complexity across the entire backend.
+
+4. Derive new independent test cases only where existing evidence is insufficient or a credible defect is suspected. Reproduce and confirm each material issue before patching. Record exact source locations, root causes, expected versus actual behaviour and reproduction evidence. Do not manufacture defects or impose unsupported requirements.
+
+5. Apply minimal and complete root-cause corrections only for confirmed in-scope defects. Preserve existing public function contracts, original tests, dataset, valid behaviour and the lightweight architecture. Retest confirmed issues and affected execution paths using independent variants.
+
+6. Review the final production code and diff line by line. Execute the complete regression suite and reuse the existing PowerShell verification script to test the actual running backend through real HTTP requests. Independently verify response correctness, completeness, ordering, filtering, error handling, repeated requests and server cleanup. Measure latency without claiming unsupported performance improvements.
+
+7. Verify publication readiness, including the standalone Git repository requirement, clean publication file manifest, README execution instructions, dependency requirements, secret exclusion and NOTES.md's mandatory 10-line limit. Do not modify or publish the parent Downloads Git repository. Do not expose the loopback development server publicly as-is.
+
+Require 100% satisfaction of applicable backend requirements, 100% passing deterministic acceptance tests, 100% precision and recall within the independently evaluated scope, unchanged original tests and zero known unresolved in-scope defects.
+
+Report confirmed findings, fixes, actual executed evidence, previous versus final results, remaining limitations and separate GO/HOLD verdicts for backend acceptance, GitHub publication and optional public deployment. Distinguish independent verification from self-verification of any new corrections.
+
+Complete all feasible verification, confirmed corrections and retesting autonomously. Reuse valid existing evidence and avoid redundant evaluation campaigns, speculative patches and unnecessary architecture changes. If no additional defects are confirmed, leave production code unchanged and close the backend acceptance gate.
+
+Do not claim universal correctness or that inaccessible employer hidden tests have passed. Do not commit, push, deploy or submit without my approval.

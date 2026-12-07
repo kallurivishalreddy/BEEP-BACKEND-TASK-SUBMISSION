@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+
+# Local engineering references, not part of the assignment deliverable.
+/AI_Agent_Engineering_Principles_v1.4.md
+/AI_Augmented_Engineering_Workflow.md
+/AI_Engineering_Implementation_and_Review_Prompts.md
+# Approved submission documents
+!/AI_Augmented_Engineering_Workflow.md
+!/AI PROMPTS(ITERATIONS).txt
